@@ -13,7 +13,7 @@ Mode: Experience. Audience: internship recruiters and entry-level cybersecurity 
 
 THESIS: The résumé is a coverage layer on an ATT&CK-Navigator-style matrix: skill areas are tactics, the techniques he actually used are cells, each cell keyed to the class projects that used it. Refuses the hero-plus-card-grid portfolio and the dark neon hacker terminal.
 
-OWN-WORLD: White analyst grid, ink #14181c headers, hairline grey cell borders, crimson heat scale (pale #f6d3cf = 1 project, deep #b3262e = 2) with a single teal #0b7a7e selection outline. Schibsted Grotesk throughout; JetBrains Mono only for IDs and counts. Square photo in a hairline frame; buttons are flat rectangular toolbar controls.
+OWN-WORLD: White analyst grid, ink #14181c headers, hairline grey cell borders, crimson heat scale (pale #f7d5d1 = 1 project, deep #b3262e = 2) with a single teal #0b7a7e selection outline. Schibsted Grotesk throughout; JetBrains Mono only for IDs and counts. Square photo in a hairline frame; buttons are flat rectangular toolbar controls.
 
 STORY: Visitor reads name, role, and that this is a security-minded IT student; scans the matrix, clicks a tactic column or technique cell, sees which projects light; jumps to the project ledger; opens the PDF or emails.
 

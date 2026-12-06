@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T10:49:49+00:00",
+  "title": "Design System: Jonathan Donis",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "light-dark(#ffffff,#0f1417)",
+        "cssVar": "--ground",
+        "dark": "#0f1417",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "strip": {
+        "role": "neutral",
+        "displayName": "Toolbar Grey",
+        "canonical": "light-dark(#eceff1,#161d22)",
+        "cssVar": "--strip",
+        "dark": "#161d22",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242526",
+          "#404244",
+          "#5f6263",
+          "#808384",
+          "#a3a5a7",
+          "#c7c9cb",
+          "#edeff0"
+        ]
+      },
+      "cell": {
+        "role": "neutral",
+        "displayName": "Empty Cell",
+        "canonical": "light-dark(#f5f6f7,#1a2227)",
+        "cssVar": "--cell",
+        "dark": "#1a2227",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252526",
+          "#414243",
+          "#606162",
+          "#818283",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "light-dark(#14181c,#e8ecee)",
+        "cssVar": "--ink",
+        "dark": "#e8ecee",
+        "tonalRamp": [
+          "#090b0d",
+          "#222528",
+          "#3f4246",
+          "#5d6266",
+          "#7e8388",
+          "#a1a6aa",
+          "#c6cacd",
+          "#eceff2"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Graphite",
+        "canonical": "light-dark(#525c64,#a3b0b8)",
+        "cssVar": "--soft",
+        "dark": "#a3b0b8",
+        "tonalRamp": [
+          "#080c0f",
+          "#20262b",
+          "#3b4349",
+          "#59636a",
+          "#7a848c",
+          "#9da6ae",
+          "#c2cad1",
+          "#e9eff5"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "light-dark(#d5dade,#2a353c)",
+        "cssVar": "--rule",
+        "dark": "#2a353c",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232527",
+          "#3f4245",
+          "#5e6265",
+          "#7f8386",
+          "#a2a6a9",
+          "#c6cacc",
+          "#eceff1"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Hairline, strong",
+        "canonical": "light-dark(#aeb6bc,#3c4a52)",
+        "cssVar": "--rule-strong",
+        "dark": "#3c4a52",
+        "tonalRamp": [
+          "#090c0e",
+          "#212629",
+          "#3d4347",
+          "#5c6267",
+          "#7c8389",
+          "#a0a6ab",
+          "#c4cace",
+          "#eaeff3"
+        ]
+      },
+      "heat-pale": {
+        "role": "primary",
+        "displayName": "Evidence Crimson, pale",
+        "canonical": "light-dark(#f7d5d1,#4a2326)",
+        "cssVar": "--heat1",
+        "dark": "#4a2326",
+        "tonalRamp": [
+          "#130807",
+          "#31201e",
+          "#523c39",
+          "#755a57",
+          "#977a77",
+          "#b89e9b",
+          "#dac3c0",
+          "#fde9e7"
+        ]
+      },
+      "heat-pale-ink": {
+        "role": "primary",
+        "displayName": "Heat Wine Ink",
+        "canonical": "light-dark(#5e1519,#f5d3d0)",
+        "cssVar": "--heat1-ink",
+        "dark": "#f5d3d0",
+        "tonalRamp": [
+          "#1e0002",
+          "#421314",
+          "#682d2c",
+          "#914847",
+          "#b66a67",
+          "#d5908c",
+          "#f5b7b4",
+          "#ffe0dc"
+        ]
+      },
+      "heat-deep": {
+        "role": "primary",
+        "displayName": "Evidence Crimson, deep",
+        "canonical": "light-dark(#b3262e,#d2444c)",
+        "cssVar": "--heat2",
+        "dark": "#d2444c",
+        "tonalRamp": [
+          "#280000",
+          "#510003",
+          "#7d0d18",
+          "#ab2a2f",
+          "#d35150",
+          "#f27e79",
+          "#ffa9a3",
+          "#ffd5ce"
+        ]
+      },
+      "heat-deep-ink": {
+        "role": "primary",
+        "displayName": "Heat Ink (white)",
+        "canonical": "#ffffff",
+        "cssVar": "--heat2-ink",
+        "dark": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "selection-teal": {
+        "role": "secondary",
+        "displayName": "Analyst Teal",
+        "canonical": "light-dark(#0b7a7e,#3cc3c8)",
+        "cssVar": "--sel",
+        "dark": "#3cc3c8",
+        "tonalRamp": [
+          "#001113",
+          "#002d30",
+          "#004d50",
+          "#086f73",
+          "#3b9195",
+          "#6db3b6",
+          "#9bd6d8",
+          "#c9f9fb"
+        ]
+      },
+      "selection-wash": {
+        "role": "secondary",
+        "displayName": "Teal Wash",
+        "canonical": "light-dark(#e3f3f3,#12312f)",
+        "cssVar": "--sel-wash",
+        "dark": "#12312f",
+        "tonalRamp": [
+          "#070c0c",
+          "#1f2727",
+          "#3a4444",
+          "#576464",
+          "#788585",
+          "#9ca8a8",
+          "#c1cccc",
+          "#e8f1f1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the header only (40px under 560px)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings on a 2px ink rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project titles in the ledger."
+      },
+      "title-tactic": {
+        "displayName": "Tactic",
+        "purpose": "Matrix tactic header names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lead (max 62ch), bullets, descriptions."
+      },
+      "body-cell": {
+        "displayName": "Cell",
+        "purpose": "Technique names in matrix cells."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons and toolbar tabs."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates, roles, notes, legend, in soft graphite; dates use tabular numerals."
+      },
+      "mono-id": {
+        "displayName": "Mono ID",
+        "purpose": "Project IDs and counts only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "selection-outline-tactic",
+        "value": "inset 0 0 0 3px var(--sel)",
+        "purpose": "Pressed tactic header. A state border, not elevation."
+      },
+      {
+        "name": "selection-outline-cell",
+        "value": "inset 0 0 0 2px var(--sel)",
+        "purpose": "Selected technique cells."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Shared easing for all transitions."
+      },
+      {
+        "name": "heat-wash",
+        "value": ".7s, delay column*140ms + row*45ms",
+        "purpose": "One-time load fill of the heat layer, left to right."
+      },
+      {
+        "name": "state",
+        "value": ".2s to .3s",
+        "purpose": "Button, chip, cell-selection and ledger-dim transitions."
+      },
+      {
+        "name": "jump-hit",
+        "value": "1.8s hold",
+        "purpose": "Teal wash on the ledger row the visitor jumped to."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none",
+        "purpose": "All transitions off under prefers-reduced-motion; heat appears immediately."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1060px"
+      },
+      {
+        "name": "md",
+        "value": "820px"
+      },
+      {
+        "name": "sm",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Flat ink toolbar control for the one main action (Résumé PDF); turns crimson on hover.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M3 13.5h10\"/></svg>Résumé PDF</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;font:600 15px/1 'Schibsted Grotesk',system-ui,sans-serif;text-decoration:none;border:1px solid var(--rule-strong,#aeb6bc);background:var(--ground,#fff);color:var(--ink,#14181c);border-radius:3px;transition:background .2s cubic-bezier(.16,1,.3,1),border-color .2s cubic-bezier(.16,1,.3,1)} .ds-btn svg{width:16px;height:16px} .ds-btn-primary{background:var(--ink,#14181c);border-color:var(--ink,#14181c);color:var(--ground,#fff)} .ds-btn-primary:hover{background:var(--heat2,#b3262e);border-color:var(--heat2,#b3262e);color:#fff} .ds-btn:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper toolbar control with a strong hairline; border goes to ink on hover.",
+      "html": "<a class=\"ds-btn2\" href=\"#\">LinkedIn</a>",
+      "css": ".ds-btn2{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;font:600 15px/1 'Schibsted Grotesk',system-ui,sans-serif;text-decoration:none;border:1px solid var(--rule-strong,#aeb6bc);background:var(--ground,#fff);color:var(--ink,#14181c);border-radius:3px;transition:border-color .2s cubic-bezier(.16,1,.3,1)} .ds-btn2:hover{border-color:var(--ink,#14181c)} .ds-btn2:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:2px}"
+    },
+    {
+      "name": "Toolbar",
+      "kind": "nav",
+      "refersTo": "toolbar",
+      "description": "Sticky grey strip with a raised file-tab for the name and right-aligned actions.",
+      "html": "<nav class=\"ds-bar\"><a class=\"ds-tab ds-home\" href=\"#\">Jonathan Donis</a><a class=\"ds-tab\" href=\"#\">Projects</a><a class=\"ds-tab\" href=\"#\">Skills</a><span class=\"ds-acts\"><a class=\"ds-tb\" href=\"#\">Email</a><a class=\"ds-tb ds-tbp\" href=\"#\">Résumé PDF</a></span></nav>",
+      "css": ".ds-bar{display:flex;align-items:stretch;min-height:52px;background:var(--strip,#eceff1);border-bottom:1px solid var(--rule,#d5dade);font-family:'Schibsted Grotesk',system-ui,sans-serif} .ds-tab{display:flex;align-items:center;padding:0 16px;font-weight:600;font-size:15px;text-decoration:none;color:var(--soft,#525c64);border-inline:1px solid transparent} .ds-tab:hover{color:var(--ink,#14181c)} .ds-home{background:var(--ground,#fff);color:var(--ink,#14181c);font-weight:800;border-color:var(--rule,#d5dade);margin-bottom:-1px;padding-inline:18px;letter-spacing:-.01em} .ds-acts{margin-left:auto;display:flex;align-items:center;gap:8px;padding:0 12px} .ds-tb{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;font:600 15px/1 inherit;text-decoration:none;border:1px solid var(--rule-strong,#aeb6bc);background:var(--ground,#fff);color:var(--ink,#14181c);border-radius:3px} .ds-tbp{background:var(--ink,#14181c);border-color:var(--ink,#14181c);color:var(--ground,#fff)} .ds-tab:focus-visible,.ds-tb:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:2px}"
+    },
+    {
+      "name": "Coverage Matrix Column",
+      "kind": "custom",
+      "refersTo": "matrix-tactic-header",
+      "description": "Signature component: ink tactic header over hairline-gapped technique cells heated by project count.",
+      "html": "<div class=\"ds-col\"><button class=\"ds-tac\" type=\"button\"><strong>Databases</strong><span>8 skills · P2 P4</span></button><div class=\"ds-cells\"><div class=\"ds-cell ds-h2\"><button class=\"ds-t\" type=\"button\">Relational database design</button><span class=\"ds-ids\"><a href=\"#\">P2</a><a href=\"#\">P4</a></span></div><div class=\"ds-cell ds-h1 ds-on\"><button class=\"ds-t\" type=\"button\">T-SQL</button><span class=\"ds-ids\"><a href=\"#\">P2</a></span></div><div class=\"ds-cell\"><button class=\"ds-t\" type=\"button\">Unlit cell</button><span class=\"ds-ids\"></span></div></div></div>",
+      "css": ".ds-col{width:300px;border:1px solid var(--rule,#d5dade);font-family:'Schibsted Grotesk',system-ui,sans-serif} .ds-tac{appearance:none;font:inherit;text-align:left;width:100%;cursor:pointer;border:0;background:var(--head,#14181c);color:var(--head-ink,#fff);padding:12px 14px 11px;display:flex;flex-direction:column;gap:2px;transition:background .25s cubic-bezier(.16,1,.3,1)} .ds-tac strong{font-size:18px;font-weight:800;letter-spacing:-.01em} .ds-tac span{font:500 12.5px/1.3 'JetBrains Mono',ui-monospace,monospace;opacity:.75} .ds-tac:hover{background:color-mix(in srgb,var(--head,#14181c) 82%,var(--heat2,#b3262e))} .ds-tac:focus-visible{box-shadow:inset 0 0 0 3px var(--sel,#0b7a7e);outline:none} .ds-cells{display:flex;flex-direction:column;gap:1px;background:var(--rule,#d5dade)} .ds-cell{display:flex;background:var(--cell,#f5f6f7);color:var(--ink,#14181c);transition:background .7s cubic-bezier(.16,1,.3,1),color .7s cubic-bezier(.16,1,.3,1)} .ds-h1{background:var(--heat1,#f7d5d1);color:var(--heat1-ink,#5e1519)} .ds-h2{background:var(--heat2,#b3262e);color:#fff} .ds-on{box-shadow:inset 0 0 0 2px var(--sel,#0b7a7e)} .ds-t{appearance:none;flex:1;text-align:left;font:500 15px/1.3 inherit;color:inherit;background:none;border:0;padding:10px 6px 10px 12px;min-height:44px;cursor:pointer} .ds-t:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:-2px} .ds-ids{display:flex;align-items:center;border-left:1px solid color-mix(in srgb,currentColor 16%,transparent);padding:0 4px 0 2px} .ds-ids a{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;font:600 12px/1 'JetBrains Mono',ui-monospace,monospace;color:inherit;text-decoration:none;border-radius:2px;opacity:.85} .ds-ids a:hover{opacity:1;text-decoration:underline}"
+    },
+    {
+      "name": "Readout Chip",
+      "kind": "chip",
+      "refersTo": "readout-chip",
+      "description": "Teal project chip shown in the readout bar while a selection is active.",
+      "html": "<a class=\"ds-chip\" href=\"#\"><b>P2</b>Patient Treatment Database</a>",
+      "css": ".ds-chip{display:inline-flex;gap:8px;align-items:center;min-height:34px;padding:0 10px;border:1px solid var(--sel,#0b7a7e);color:var(--sel,#0b7a7e);background:var(--ground,#fff);text-decoration:none;border-radius:3px;font:600 14px 'Schibsted Grotesk',system-ui,sans-serif} .ds-chip b{font:700 12px 'JetBrains Mono',ui-monospace,monospace} .ds-chip:hover{background:var(--sel-wash,#e3f3f3)} .ds-chip:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:2px}"
+    },
+    {
+      "name": "Tool Tag",
+      "kind": "chip",
+      "refersTo": "tool-tag",
+      "description": "Square hairline tag listing a project's tools.",
+      "html": "<span class=\"ds-tag\">Microsoft SQL Server</span> <span class=\"ds-tag\">T-SQL</span>",
+      "css": ".ds-tag{display:inline-block;font:600 13px 'Schibsted Grotesk',system-ui,sans-serif;padding:3px 9px;background:var(--cell,#f5f6f7);border:1px solid var(--rule,#d5dade);color:var(--ink,#14181c)}"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "card",
+      "refersTo": "ledger-row-hit",
+      "description": "Numbered project row: crimson mono ID gutter, title block, bullets with crimson markers, hairline below.",
+      "html": "<div class=\"ds-pr\"><div class=\"ds-pid\">P2</div><div><h3>Patient Treatment Database</h3><div class=\"ds-meta\">Fall 2026 · Individual</div></div><ul><li>Built a 7-table database</li><li>Enforced keys and CHECK constraints</li></ul></div>",
+      "css": ".ds-pr{display:grid;grid-template-columns:72px 1fr 1.25fr;gap:8px 28px;padding:24px 0;border-bottom:1px solid var(--rule,#d5dade);font:400 17px/1.55 'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink,#14181c);transition:background .3s cubic-bezier(.16,1,.3,1)} .ds-pr:hover{background:var(--sel-wash,#e3f3f3)} .ds-pid{font:700 15px/1.4 'JetBrains Mono',ui-monospace,monospace;color:var(--heat2,#b3262e)} .ds-pr:hover .ds-pid{color:var(--sel,#0b7a7e)} .ds-pr h3{margin:0;font-size:22px;font-weight:800;line-height:1.15;letter-spacing:-.015em} .ds-meta{font-size:14px;color:var(--soft,#525c64);margin-top:6px} .ds-pr ul{margin:0;padding-left:18px} .ds-pr li::marker{color:var(--heat2,#b3262e)}"
+    },
+    {
+      "name": "Section Head",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Heavy section heading on a 2px ink rule with a soft note to the right.",
+      "html": "<div class=\"ds-sh\"><h2>Projects</h2><p>All of these are class projects at Florida State University.</p></div>",
+      "css": ".ds-sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;border-bottom:2px solid var(--ink,#14181c);padding-bottom:12px;font-family:'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink,#14181c)} .ds-sh h2{margin:0;font-size:40px;font-weight:800;line-height:1;letter-spacing:-.02em} .ds-sh p{margin:0;color:var(--soft,#525c64);font-size:15px;max-width:60ch}"
+    },
+    {
+      "name": "Contact Links",
+      "kind": "custom",
+      "refersTo": "contact-band",
+      "description": "Ink band with ruled link rows that slide right and tint crimson on hover.",
+      "html": "<div class=\"ds-ct\"><a href=\"#\"><span>Email</span><span>address</span></a><a href=\"#\"><span>Résumé</span><span>PDF</span></a></div>",
+      "css": ".ds-ct{background:var(--head,#14181c);color:var(--head-ink,#fff);padding:32px;display:grid;font-family:'Schibsted Grotesk',system-ui,sans-serif} .ds-ct a{display:flex;justify-content:space-between;gap:16px;padding:16px 4px;border-bottom:1px solid color-mix(in srgb,var(--head-ink,#fff) 30%,transparent);color:inherit;text-decoration:none;font-weight:600;font-size:18px;transition:padding .3s cubic-bezier(.16,1,.3,1),color .2s} .ds-ct a span:last-child{font-weight:500;font-size:16px;opacity:.8} .ds-ct a:hover{padding-left:12px;color:color-mix(in srgb,var(--head-ink,#fff) 70%,var(--heat2,#b3262e))} .ds-ct a:focus-visible{outline:2px solid var(--sel,#0b7a7e);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Coverage Layer",
+    "overview": "The site is an analyst's worksheet, not a portfolio poster. Skills are laid out the way a threat-coverage matrix lays out techniques: four tactic columns under ink headers, one cell per technique, each cell filled with crimson heat in proportion to how many class projects actually used it, and keyed by mono project IDs (P1 to P6) to a numbered ledger below. Reading the page is reading coverage: what is filled, what is pale, which project proves it.\n\nThe material is white paper ruled with grey hairlines. Structure comes from 1px borders and from a 1px gap that lets the rule colour show between cells, never from shadow or card lift. Colour carries data only. Crimson is evidence (heat, project IDs, list markers); a single teal is the analyst's selection (outline, readout chips, focus ring, the row the visitor jumped to). Everything else is ink, soft grey, and three near-white surfaces. Density is a working tool's density: compact cells, tight toolbar, generous only between sections.\n\nType is one grotesk family doing all the talking, set heavy and tight at the top of the hierarchy, with a monospace face reserved for machine-readable things: IDs and counts. Motion is a single event: on load the heat layer washes into the cells column by column, then the page holds still. The world refuses the hero-plus-card-grid portfolio and the dark neon hacker terminal; light and dark modes are the same analyst grid, not a \"hacker\" reskin.",
+    "keyCharacteristics": [
+      "Matrix first: the coverage grid is the dominant element below the header, full container width.",
+      "Flat hairline structure, 0 to 3px corners, no drop shadows.",
+      "Crimson encodes evidence; teal encodes the current selection; nothing else is coloured.",
+      "Schibsted Grotesk at weight 800 for headings, JetBrains Mono only for IDs and counts.",
+      "Flat rectangular toolbar controls; a square photo in a hairline frame.",
+      "One load animation (the heat wash), short state transitions, everything off under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Heat Means Evidence Rule",
+        "body": "Crimson fills a matrix cell only in proportion to the number of listed projects that used that technique (pale = 1, deep = 2). No cell is heated for emphasis, and no new heat step is added without a project count to back it.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Teal Rule",
+        "body": "Teal means \"currently selected or focused\". It never decorates, never fills a large area, and never appears at rest except as the focus ring.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono-for-Machines Rule",
+        "body": "JetBrains Mono is for identifiers and counts only (project IDs, skill counts, readout numbers). Prose, labels, dates and headings stay in Schibsted Grotesk.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy-Top Rule",
+        "body": "Every heading level is weight 800 with negative tracking; hierarchy comes from size, not from switching weights or families.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Grid Rule",
+        "body": "Panels and cells are separated by 1px rule-colour borders or a 1px gap over a rule-colour background. A surface never floats; if something needs to stand out, it gets ink fill, heat, or a teal inset outline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the coverage matrix as the dominant element below the header, at full container width, with its strip and readout attached above it.",
+      "**Do** derive every heat fill from the project data: pale for one project, deep crimson for two (The Heat Means Evidence Rule).",
+      "**Do** reserve teal for selection, focus and the jumped-to row (The One Teal Rule).",
+      "**Do** build structure with 1px hairlines and 1px gaps over the rule colour, and keep corners at 0, with 2 to 3px only on interactive controls.",
+      "**Do** set all headings in Schibsted Grotesk 800 with negative tracking, and use JetBrains Mono only for IDs and counts.",
+      "**Do** declare every new colour as a `light-dark()` pair on `:root` and keep both modes the same analyst grid.",
+      "**Do** keep touch targets at least 44px for cells and 32px for in-cell ID links, and keep the global 2px teal focus ring.",
+      "**Do** turn off all transitions under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** build a hero-plus-card-grid portfolio layout or lift content onto shadowed cards; there are no drop shadows in this system.",
+      "**Don't** reskin the dark mode as a neon hacker terminal: no glows, no green-on-black, no scanlines, no monospace prose.",
+      "**Don't** heat a cell, or colour anything crimson as a fill, for emphasis alone.",
+      "**Don't** introduce a second accent hue or use teal decoratively at rest.",
+      "**Don't** set prose, dates or labels in JetBrains Mono.",
+      "**Don't** round panels, cells, tags or the photo frame.",
+      "**Don't** add motion beyond the single load wash and short state transitions."
+    ]
+  }
+}

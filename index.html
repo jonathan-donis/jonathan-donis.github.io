@@ -26,6 +26,7 @@
   --heat1-ink:light-dark(#5e1519,#f5d3d0);
   --heat2:light-dark(#b3262e,#d2444c);
   --heat2-ink:#ffffff;
+  --heat-text:light-dark(#b3262e,#f0767b);
   --sel:light-dark(#0b7a7e,#3cc3c8);
   --sel-wash:light-dark(#e3f3f3,#12312f);
   --head:light-dark(#14181c,#e8ecee);
@@ -69,7 +70,7 @@ p{margin:0}
 .me{display:block;width:clamp(120px,11vw,156px);aspect-ratio:1;height:auto;object-fit:cover;border:1px solid var(--rule-strong);padding:4px;background:var(--ground)}
 h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 .role{margin-top:14px;font-size:clamp(17px,1.5vw,20px);font-weight:600}
-.role b{color:var(--heat2);font-weight:700;white-space:nowrap}
+.role b{color:var(--heat-text);font-weight:700;white-space:nowrap}
 .lead{max-width:62ch;color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 
@@ -79,7 +80,7 @@ h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 .mxbar h2{font-size:17px;letter-spacing:-.01em}
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;color:var(--soft)}
 .legend i{display:inline-block;width:18px;height:12px;vertical-align:-1px;margin-right:6px;border:1px solid var(--rule)}
-.legend .l0{background:var(--cell)}.legend .l1{background:var(--heat1)}.legend .l2{background:var(--heat2);border-color:var(--heat2)}
+.legend .l1{background:var(--heat1)}.legend .l2{background:var(--heat2);border-color:var(--heat2)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-right:0}
 .col{border-right:1px solid var(--rule);display:flex;flex-direction:column}
 .tac{appearance:none;font:inherit;text-align:left;cursor:pointer;border:0;background:var(--head);color:var(--head-ink);padding:12px 14px 11px;display:flex;flex-direction:column;gap:2px;transition:background .25s var(--ease)}
@@ -106,8 +107,11 @@ h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 .readout .plist a{display:inline-flex;gap:8px;align-items:center;min-height:34px;padding:0 10px;border:1px solid var(--sel);color:var(--sel);text-decoration:none;border-radius:3px;font-weight:600;font-size:14px}
 .readout .plist a b{font:700 12px var(--mono)}
 .readout .plist a:hover{background:var(--sel-wash)}
-.readout .clr{margin-left:auto;appearance:none;font:600 14px var(--sans);background:none;border:0;color:var(--soft);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:34px}
-.readout:empty{display:none}
+.readout .clr{margin-left:auto;padding-left:12px;appearance:none;font:600 14px var(--sans);background:none;border:0;color:var(--soft);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:34px}
+.readout:not(.stats){flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.readout:not(.stats)::-webkit-scrollbar{display:none}
+.readout .plist{flex-wrap:nowrap}
+.readout>*{flex:none}
 .readout.stats{border-bottom:1px solid var(--rule);border-top:0;min-height:48px}
 .readout .stat{color:var(--soft)}
 .readout .stat b{color:var(--ink);font-family:var(--mono);font-weight:700}
@@ -121,12 +125,12 @@ h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 
 .proj{list-style:none;margin:0;padding:0}
 .pr{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.25fr);gap:8px 28px;padding:24px 0;border-bottom:1px solid var(--rule);transition:opacity .3s var(--ease),background .3s var(--ease);scroll-margin-top:80px}
-.pr .pid{font:700 15px/1.4 var(--mono);color:var(--heat2)}
+.pr .pid{font:700 15px/1.4 var(--mono);color:var(--heat-text)}
 .pr h3{font-size:clamp(20px,1.8vw,24px);line-height:1.15;letter-spacing:-.015em}
 .pr .meta{font-size:14px;color:var(--soft);margin-top:6px}
 .pr ul{margin:0;padding-left:18px}
 .pr li{margin:0 0 4px}
-.pr li::marker{color:var(--heat2)}
+.pr li::marker{color:var(--heat-text)}
 .tools{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
 .tools span{font-size:13px;font-weight:600;padding:3px 9px;background:var(--cell);border:1px solid var(--rule)}
 .dimmed .pr{opacity:.35}
@@ -140,7 +144,7 @@ h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 .row strong{font-size:20px;letter-spacing:-.01em}
 .when{font:500 15px var(--sans);font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
 .job .meta{color:var(--soft);font-size:15px;margin:2px 0 10px}
-.job ul{margin:0;padding-left:18px}.job li{margin-bottom:5px}.job li::marker{color:var(--heat2)}
+.job ul{margin:0;padding-left:18px}.job li{margin-bottom:5px}.job li::marker{color:var(--heat-text)}
 .sk{display:grid;grid-template-columns:150px minmax(0,1fr);border-bottom:1px solid var(--rule)}
 .sk h3{font-size:15px;font-weight:700;padding:14px 0;letter-spacing:0}
 .sk .pills{display:flex;flex-wrap:wrap;gap:4px;padding:11px 0}
@@ -176,12 +180,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .col{flex:0 0 min(78vw,320px);scroll-snap-align:start}
 }
 @media (max-width:560px){
-  .hd{padding-block:16px 18px}
+  .hd{padding-block:14px 16px}
   .hd .wrap{grid-template-columns:76px minmax(0,1fr);gap:14px 16px;align-items:center}
   .me{width:76px;padding:3px}
   h1{font-size:40px}
   .role{margin-top:8px;font-size:16px}
-  .lead{font-size:15.5px;line-height:1.5}
+  .lead{font-size:15px;line-height:1.47}
   .acts{margin-top:12px;gap:6px}
   .btn.lg{min-height:44px;padding:0 12px;font-size:14px}
   .mxbar{padding:8px 12px;gap:4px 12px}
@@ -190,13 +194,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .tac{padding:9px 12px 8px}
   .tac strong{font-size:16px}
   .cell .t{min-height:40px;padding:8px 6px 8px 12px;font-size:14.5px}
+  .readout{min-height:46px;padding:6px 12px;font-size:14px}
+  .readout .plist a{min-height:32px}
   .bar .tab:not(.home){display:none}
   .bar .navacts .btn:not(.primary){display:none}
   .pr{grid-template-columns:minmax(0,1fr);gap:6px}
   .pr .body{grid-column:1}
   .sk{grid-template-columns:minmax(0,1fr)}
   .sk h3{padding-bottom:0}
-  .readout .clr{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -332,7 +337,7 @@ tactics.forEach(t=>t.projects=[...new Set(t.techs.flatMap(x=>x[1]))].sort());
 const grid=document.getElementById('grid');
 grid.innerHTML=tactics.map(t=>`<div class="col" data-t="${t.id}">
   <button class="tac" type="button" data-t="${t.id}" aria-pressed="false"><strong>${esc(t.name)}</strong><span>${t.techs.length} skills · ${t.projects.map(code).join(' ')}</span></button>
-  <div class="cells">${t.techs.map(([n,ps],i)=>`<div class="cell" data-h="${ps.length}" data-k="${t.id}-${i}" style="transition-delay:${0}ms">
+  <div class="cells">${t.techs.map(([n,ps],i)=>`<div class="cell" data-h="${ps.length}" data-k="${t.id}-${i}">
     <button class="t" type="button" data-k="${t.id}-${i}">${esc(n)}</button>
     <span class="ids">${ps.map(p=>`<a href="#${p}" data-jump="${p}" aria-label="Go to ${esc(P(p).title)}">${code(p)}</a>`).join('')}</span></div>`).join('')}<div class="fill"></div></div>
 </div>`).join('');
@@ -364,7 +369,12 @@ function render(){
   projList.querySelectorAll('.pr').forEach(r=>r.classList.toggle('on',ps.includes(r.id)));
   readout.innerHTML=sel
     ?`<span class="what">${esc(label)}</span><span class="stat">used in</span><span class="plist">${ps.map(p=>`<a href="#${p}" data-jump="${p}"><b>${code(p)}</b>${esc(P(p).title)}</a>`).join('')}</span><button class="clr" type="button">Show all</button>`
-    :'';
+    :`<span class="stat">Select a skill area or a skill to see the projects where I used it.</span>`;
+}
+function keep(col){
+  if(grid.scrollWidth<=grid.clientWidth+1)return;
+  const g=grid.getBoundingClientRect(),c=col.getBoundingClientRect();
+  if(c.left<g.left||c.right>g.right)grid.scrollBy({left:c.left-g.left,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
 function jump(pid){
   const r=document.getElementById(pid);if(!r)return;
@@ -374,8 +384,8 @@ function jump(pid){
 }
 document.addEventListener('click',e=>{
   const j=e.target.closest('[data-jump]');if(j){e.preventDefault();jump(j.dataset.jump);return}
-  const tac=e.target.closest('.tac');if(tac){const id=tac.dataset.t;sel=(sel&&sel.type=='t'&&sel.id==id)?null:{type:'t',id};render();return}
-  const t=e.target.closest('.cell .t');if(t){const id=t.dataset.k;sel=(sel&&sel.type=='k'&&sel.id==id)?null:{type:'k',id};render();return}
+  const tac=e.target.closest('.tac');if(tac){const id=tac.dataset.t;sel=(sel&&sel.type=='t'&&sel.id==id)?null:{type:'t',id};render();keep(tac.closest('.col'));return}
+  const t=e.target.closest('.cell .t');if(t){const id=t.dataset.k;sel=(sel&&sel.type=='k'&&sel.id==id)?null:{type:'k',id};render();keep(t.closest('.col'));return}
   if(e.target.closest('.clr')){sel=null;render()}
 });
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&sel){sel=null;render()}});
