@@ -112,6 +112,8 @@ h1{font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:-.035em}
 .readout:not(.stats)::-webkit-scrollbar{display:none}
 .readout .plist{flex-wrap:nowrap}
 .readout>*{flex:none}
+.readout .what{flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
+.ph-s{display:none}
 .readout.stats{border-bottom:1px solid var(--rule);border-top:0;min-height:48px}
 .readout .stat{color:var(--soft)}
 .readout .stat b{color:var(--ink);font-family:var(--mono);font-weight:700}
@@ -195,7 +197,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .tac strong{font-size:16px}
   .cell .t{min-height:40px;padding:8px 6px 8px 12px;font-size:14.5px}
   .readout{min-height:46px;padding:6px 12px;font-size:14px}
-  .readout .plist a{min-height:32px}
+  .readout .plist a{min-height:32px;padding:0 8px}
+  .readout .pt,.readout .ui,.ph-l{display:none}
+  .ph-s{display:inline}
+  .readout:not(.stats){gap:8px}
   .bar .tab:not(.home){display:none}
   .bar .navacts .btn:not(.primary){display:none}
   .pr{grid-template-columns:minmax(0,1fr);gap:6px}
@@ -368,8 +373,8 @@ function render(){
   });
   projList.querySelectorAll('.pr').forEach(r=>r.classList.toggle('on',ps.includes(r.id)));
   readout.innerHTML=sel
-    ?`<span class="what">${esc(label)}</span><span class="stat">used in</span><span class="plist">${ps.map(p=>`<a href="#${p}" data-jump="${p}"><b>${code(p)}</b>${esc(P(p).title)}</a>`).join('')}</span><button class="clr" type="button">Show all</button>`
-    :`<span class="stat">Select a skill area or a skill to see the projects where I used it.</span>`;
+    ?`<span class="what">${esc(label)}</span><span class="stat ui">used in</span><span class="plist">${ps.map(p=>`<a href="#${p}" data-jump="${p}" aria-label="${code(p)} ${esc(P(p).title)}"><b>${code(p)}</b><span class="pt">${esc(P(p).title)}</span></a>`).join('')}</span><button class="clr" type="button">Show all</button>`
+    :`<span class="stat"><span class="ph-l">Select a skill area or a skill to see the projects where I used it.</span><span class="ph-s">Tap a skill area or a skill.</span></span>`;
 }
 function keep(col){
   if(grid.scrollWidth<=grid.clientWidth+1)return;
